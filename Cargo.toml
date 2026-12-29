@@ -4,3 +4,6 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+
+[dev-dependencies]
+attos-explorer = { git = "https://github.com/atto-os/atto-os-explorer", rev = "bf867ae0fce7ef64f56acad6c1ac033992c184c0" }
